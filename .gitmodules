@@ -101,6 +101,9 @@
 [submodule "TLIC"]
 	path = TLIC
 	url = https://github.com/guangbaog/tlic
+[submodule "factorDistADMM"]
+	path = factorDistADMM
+	url = https://github.com/cran/factorDistADMM
 [submodule "oesir"]
 	path = oesir
 	url = https://github.com/cran/oesir
