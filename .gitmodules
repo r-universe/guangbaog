@@ -59,6 +59,9 @@
 [submodule "EFM"]
 	path = EFM
 	url = https://github.com/cran/EFM
+[submodule "EFMgof"]
+	path = EFMgof
+	url = https://github.com/cran/EFMgof
 [submodule "ELIC"]
 	path = ELIC
 	url = https://github.com/cran/ELIC
